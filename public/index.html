@@ -37,15 +37,13 @@
     </style>
 </head>
 <body>
-    <main class="card">
-        <h1>CI/CD Lab ของ ปิยาภัสร์ นาต๊ะ</h1>
-        <h1>CI/CD Lab ของ ปิยาภัสร์ นาต๊ะ</h1>
-<p>อัปเดตครั้งที่ 2: ทดลอง Continuous Deployment</p>
-<p>เวอร์ชันหน้าเว็บ: <span class="tag">1.1.0</span></p>
-<p>เวอร์ชันหน้าเว็บ: <span class="tag">1.1.0</span></p>
-        <p>สถานะจาก API: <b id="status">กำลังโหลด...</b></p>
-        <p>เว็บนี้ deploy อัตโนมัติจาก GitHub ผ่าน Cloudflare Pages</p>
-    </main>
+<main class="card">
+    <h1>CI/CD Lab ของ ปิยาภัสร์ นาต๊ะ</h1>
+    <p>อัปเดตครั้งที่ 2: ทดลอง Continuous Deployment</p>
+    <p>เวอร์ชันหน้าเว็บ: <span class="tag">1.1.0</span></p>
+    <p>สถานะจาก API: <b id="status">กำลังโหลด...</b></p>
+    <p>เว็บนี้ deploy อัตโนมัติจาก GitHub ผ่าน Cloudflare Pages</p>
+</main>
     <script>
         fetch("/api/status")
             .then((r) => r.json())
